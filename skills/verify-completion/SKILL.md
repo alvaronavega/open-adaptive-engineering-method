@@ -70,6 +70,26 @@ Completion evaluation must include the following gates when applicable:
 
 - Artifacts may remain only if necessary for execution, testing, maintenance, canonical documentation, or governance. Otherwise, they must be removed.
 
+### Safe Change Boundary Gate
+
+Before any materially destructive operation (deletion or major reorganization):
+
+- Analyze fully the impacted elements
+- Identify what will be affected
+- Ensure recovery via checkpoint or equivalent
+- Request explicit human approval if needed
+- Only then proceed with change
+- Validate post-change
+- Clean temporary residuals
+
+Non-destructive trivial changes do not trigger this gate.
+
+Strict rules against destructive mechanisms like git reset --hard or git clean -fdx.
+
+Untracked files must be protected; no silent deletion allowed.
+
+Safe Change Boundary complements Artifact Survival Gate, ensuring recovery and approval before risky change.
+
 A slice or change may reach COMPLETE only when all are true:
 
 - required outcome exists
