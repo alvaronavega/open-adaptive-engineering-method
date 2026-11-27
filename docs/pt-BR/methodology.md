@@ -58,7 +58,6 @@ flowchart LR
 ## Princípios de fundação
 
 1. **Adaptar profundidade ao risco real**
-2. **Incorporar princípios OAEM onde aplicável**
 2. **Vertical por padrão (horizontal apenas por necessidade demonstrada)**
 3. **Menor artefato suficiente**
 4. **Evidência acima de alegações**

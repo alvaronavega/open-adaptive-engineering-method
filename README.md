@@ -2,68 +2,68 @@
 
 ![OAEM Banner](assets/oaem-banner.svg)
 
-**pt-BR disponível:** [README.pt-BR.md](README.pt-BR.md)
+**Available in Portuguese:** [README.pt-BR.md](README.pt-BR.md)
 
 ---
 
-## O que é OAEM?
+## What is OAEM?
 
-OAEM é um método aberto, adaptativo e humano-centrado para engenharia de software com suporte inteligente. Ele permite adoção proporcional, artefatos mínimos e validação contínua — protegendo autoridade humana e promovendo evolução evidenciada.
+OAEM is an open, adaptive, human-centered method for intelligent software engineering. It enables proportional adoption, minimal artifacts, and continuous validation — safeguarding human authority and promoting evidenced evolution.
 
 ---
 
-## Componentes Canônicos
+## Canonical Components
 
 ### OAEM Method
 
-- **Sem runtime obrigatório.**
-- Pode ser adotado por qualquer projeto apenas com contrato mínimo (.oaem.yaml).
-- Independente de linguagem e stack.
+- **No mandatory runtime.**
+- Can be adopted by any project with a minimal contract (.oaem.yaml).
+- Language and stack independent.
 
 ### OAEM Toolkit
 
-- **Implementação de referência prática.**
-- Principal runtime: **Python**
-- Pode ser integrado como toolkit externo por qualquer projeto.
-- Fornece:
-  - Bootstrap Plug-and-Play (adoption)
-  - Experience Layer (persistência, canonicidade)
+- **Practical reference implementation.**
+- Primary runtime: **Python**
+- Can be integrated as an external toolkit by any project.
+- Provides:
+  - Plug-and-Play Bootstrap (adoption)
+  - Experience Layer (persistence, canonicity)
   - Adaptive Intent Normalization (AIN)
-  - Loop Guard (proteção de workflow)
+  - Loop Guard (workflow protection)
 
 ---
 
-## Como adotar OAEM?
+## How to adopt OAEM?
 
-1. **Inclua um manifesto mínimo** no projeto:
+1. **Include a minimal manifest** in the project:
    ```yaml
    oaem: "0.1"
-   mode: "toolkit"   # ou "method-only"
+   mode: "toolkit"   # or "method-only"
    ```
-   Nome do arquivo: `.oaem.yaml`
+   File name: `.oaem.yaml`
 
-2. **OAEM permanece externo** — não é necessário copiar código, skills, templates ou docs para o repositório consumidor.
+2. **OAEM remains external** — there's no need to copy code, skills, templates, or docs to the consumer repository.
 
-3. **Escolha o modo:**
-   - `method-only`: aplica apenas o método, sem dependências de runtime.
-   - `toolkit`: integra OAEM Toolkit Python para recursos completos.
+3. **Choose the mode:**
+   - `method-only`: applies only the method, with no runtime dependencies.
+   - `toolkit`: integrates the Python OAEM Toolkit for full capabilities.
 
-4. **OAEM pode ser adotado em qualquer stack:**
-   - Node.js, Python, Java, .NET, Go, outros.
+4. **OAEM can be adopted in any stack:**
+   - Node.js, Python, Java, .NET, Go, others.
 
 ---
 
-## Estrutura Atual do Repositório
+## Current Repository Structure
 
 ```plaintext
-toolkit/                 # Toolkit Python canônico
+toolkit/                 # Canonical Python Toolkit
   ├── __init__.py
   ├── adoption.py
   ├── experience.py
   ├── intent.py
   └── loop_guard.py
 
-tests/                   # Testes canônicos e reprodutíveis
+tests/                   # Canonical and reproducible tests
   ├── test_adoption.py
   ├── test_experience.py
   ├── test_extended_loop_guard.py
@@ -92,49 +92,49 @@ THIRD_PARTY_NOTICES.md
 
 ## OAEM Plug-and-Play
 
-- Adoção simples via manifesto.
-- Nenhuma dependência onerosa para o consumidor.
-- Bootstrap/Adoption sem side-effects destrutivos.
+- Simple adoption via manifest.
+- No burdensome dependencies for the consumer.
+- Bootstrap/Adoption without destructive side-effects.
 
 ---
 
 ## Adaptive Intent Normalization (AIN)
 
-- Interpreta comandos naturais automaticamente (ex: “continue”, “corrija e valide”).
-- Aplica a estrutura mínima suficiente para cada intenção.
-- Nível 0: direto · Nível 1: normalização leve · Nível 2: contrato estruturado.
-- Nunca altera a intenção do usuário.
+- Automatically interprets natural commands (e.g., “continue”, “fix and validate”).
+- Applies the minimal structure necessary for each intent.
+- Level 0: direct · Level 1: light normalization · Level 2: structured contract.
+- Never alters the user's intention.
 
 ---
 
 ## Experience Layer
 
-- Persistência de decisões e validação entre sessões.
-- Lida com contradições, autoridade e isolamento de projetos.
+- Persistence of decisions and validation across sessions.
+- Handles contradictions, authority, and project isolation.
 
 ---
 
 ## Loop Guard
 
-- Idêntifica loops de falhas equivalentes.
-- Permite retry produtivo/limite, redirect advisory, stuck detection.
-- Não impõe barreira humana sem justificativa.
+- Identifies equivalent failure loops.
+- Allows productive retry/limitation, advisory redirect, stuck detection.
+- Does not impose a human barrier without justification.
 
 ---
 
-## Proveniência
+## Provenance
 
-Inspirado em:
-- Ralph (apenas inspiração, sem código incorporado)
-- Microsoft TokenEconomizer (referência, sem dependência real)
+Inspired by:
+- Ralph (inspiration only, no embedded code)
+- Microsoft TokenEconomizer (reference only, no real dependency)
 - Skills for Real Engineers
 - GitHub Spec Kit
 
 ---
 
-## Governança, Segurança, Roadmap
+## Governance, Security, Roadmap
 
-Consulte:
+Consult:
 - [GOVERNANCE](docs/en/governance.md)
 - [SECURITY.md](SECURITY.md)
 - [CHANGELOG.md](CHANGELOG.md)
@@ -142,12 +142,12 @@ Consulte:
 
 ---
 
-## Contribuindo
+## Contributing
 
-Veja [CONTRIBUTING.md](CONTRIBUTING.md).
+See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ---
 
-## Licença
+## License
 
-MIT — veja [LICENSE](LICENSE).
+MIT — see [LICENSE](LICENSE).

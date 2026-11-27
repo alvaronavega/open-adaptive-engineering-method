@@ -111,9 +111,11 @@ When applicable, verify all of the following:
 
 - If the change altered public behavior, canonical documentation still describes the real product.
 - If the change altered commands, configuration, adoption, or usage flow, the relevant README/getting-started instructions remain correct.
+- If the README describes a structure, command, path, or product state that no longer exists, COMPLETE must be blocked until corrected.
 - If the change altered architecture, responsibilities, canonical paths, or runtime expectations, the architectural authority remains correct.
 - If a new document was created, it does not duplicate an existing canonical authority without justification.
 - If a document became obsolete, it must be updated, consolidated, or removed.
+- Known broken internal links, invalid paths, or incompatible human instructions must block COMPLETE when they affect current canonical documentation.
 - A task must not be declared COMPLETE when human instructions are materially inconsistent with real behavior.
 
 Do not require documentation churn for strictly internal changes without documentable impact.
@@ -145,6 +147,7 @@ This includes, when unjustified:
 - placeholder
 - intermediate report
 - duplicate authority
+- temporary scripts or scaffolding from the execution itself
 - “maybe useful later” material
 
 Git preserves history. Do not keep artifacts only as memory of previous stages.

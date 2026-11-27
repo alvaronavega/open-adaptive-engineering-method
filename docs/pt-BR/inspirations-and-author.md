@@ -13,6 +13,23 @@ OAEM foi inspirado, em parte, por:
 OAEM não é fork nem substituição de nenhum dos projetos, nem tem endosso por parte deles.  
 Surgiu de experiência prática em longo prazo aplicando abordagens orientadas por especificação e Skills em contextos multiagente e multiharness, onde governança adicional e contratos de evidência foram necessários.
 
+## Proveniência
+
+### Ralph
+
+- Relação: Inspiração
+- Áreas: Padrões iterativos de execução
+- Incorporado: Não
+- Dependência: Não
+
+### Microsoft TokenEconomizer
+
+- Relação: Referência/Inspiração
+- Áreas estudadas: otimização de experiência, detecção/proteção de loops, poda de ferramentas, telemetria de custo
+- As implementações da OAEM são independentes
+- Incorporado: Não
+- Dependência: Não
+
 ## Autor
 
 ### Alvaro Navega

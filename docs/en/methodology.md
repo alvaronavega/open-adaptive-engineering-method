@@ -124,6 +124,34 @@ Flow:
 Canonical rule:
 **Use the minimum sufficient engineering artifact for the real risk.**
 
+## Artifact lifecycle
+
+Experimental artifacts are temporary by default.
+
+After an experimental decision:
+- durable knowledge should be consolidated into the appropriate canonical artifact;
+- durable tests should be moved to the canonical surface;
+- disposable scaffolding should be removed;
+- regenerable runtime outputs should be ignored;
+- historical evidence should be preserved only when necessary.
+
+Canonical principle:
+**MINIMUM NECESSARY REPOSITORY**
+
+The repository should contain the minimum necessary to:
+- understand OAEM;
+- apply OAEM;
+- validate OAEM;
+- evolve OAEM;
+- reproduce the necessary state.
+
+It must not become a permanent archive of every exploration ever performed.
+
+A new artifact should only be created when:
+1. there is a distinct durable responsibility;
+2. no existing canonical artifact is suitable;
+3. the benefit of separation exceeds the cost of maintenance and discovery.
+
 ## Completion and evidence
 
 “Done” is a contract, not an agent statement.
@@ -163,7 +191,23 @@ Real human boundaries include:
 - release/publish/deploy;
 - business/product/legal/compliance decisions.
 
-## Checkpoint policy
+## Human reporting policy
+
+Adopt the principle: HUMAN-READABLE BY DEFAULT. MACHINE-READABLE WHEN NECESSARY.
+
+### Standard report format
+1. **Execution Result**: Status
+2. **What happened**: Clear description of what occurred.
+3. **What was done**: Material changes or actions.
+4. **What was validated**: Accepted behaviors or conditions.
+5. **What was not validated**: Explicitly marked as NOT_EXECUTED or NOT_PROVEN.
+6. **Problems found**: Failures, inconsistencies, or risks.
+7. **Blockers**: Genuine blockers.
+8. **What you need to do**: Exact required action.
+9. **Recommended next step**: Optional future action or idea.
+
+### Optional technical state
+Presented after the human report for automation or compatibility.
 
 Long autonomous work should proceed as:
 
