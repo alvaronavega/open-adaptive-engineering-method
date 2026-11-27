@@ -1,104 +1,153 @@
-# OAEM
+# OAEM · Open Adaptive Engineering Method
 
 ![OAEM Banner](assets/oaem-banner.svg)
 
-**English** | [Português (Brasil)](README.pt-BR.md)
+**pt-BR disponível:** [README.pt-BR.md](README.pt-BR.md)
 
 ---
 
-## Experimental Foundation v0.1
+## O que é OAEM?
 
-OAEM (Open Adaptive Engineering Method) is an open, adaptive, evidence-driven, human-governed software engineering methodology for AI-assisted development.
+OAEM é um método aberto, adaptativo e humano-centrado para engenharia de software com suporte inteligente. Ele permite adoção proporcional, artefatos mínimos e validação contínua — protegendo autoridade humana e promovendo evolução evidenciada.
 
-## For Humans
+---
 
-Understand what OAEM is, why it exists, how to classify changes, select minimum sufficient methodology depth, adopt incrementally, preserve human authority, use autonomous execution safely, and apply checkpoints to reduce risk.
+## Componentes Canônicos
 
-[Get Started for Humans](docs/en/getting-started.md#getting-started-for-humans)
+### OAEM Method
 
-## For AI Agents
+- **Sem runtime obrigatório.**
+- Pode ser adotado por qualquer projeto apenas com contrato mínimo (.oaem.yaml).
+- Independente de linguagem e stack.
 
-Bootstrap OAEM-aware execution with stepwise classification, completion contract satisfaction, fault correction, checkpointing, and escalation for human boundaries.
+### OAEM Toolkit
 
-[Get Started for AI Agents](docs/en/getting-started.md#getting-started-for-ai-agents)
+- **Implementação de referência prática.**
+- Principal runtime: **Python**
+- Pode ser integrado como toolkit externo por qualquer projeto.
+- Fornece:
+  - Bootstrap Plug-and-Play (adoption)
+  - Experience Layer (persistência, canonicidade)
+  - Adaptive Intent Normalization (AIN)
+  - Loop Guard (proteção de workflow)
 
-## Core Principles
+---
 
-- Adapt depth to real risk
-- Vertical by default (horizontal only by demonstrated necessity)
-- Minimum sufficient artifact
-- Evidence over claims
-- Human authority for consequential decisions
-- Fix bounded defects and continue
-- Checkpoint coherent progress
-- One canonical authority per responsibility
-- Harness isolation
-- Fresh-clone reproducibility
-- Model-agnostic core
-- Harness-agnostic core
-- Learn from real use
-- Opinionated but evidence-humble
+## Como adotar OAEM?
 
-## OAEM Method Loop
+1. **Inclua um manifesto mínimo** no projeto:
+   ```yaml
+   oaem: "0.1"
+   mode: "toolkit"   # ou "method-only"
+   ```
+   Nome do arquivo: `.oaem.yaml`
 
-```mermaid
-flowchart LR
-    A[Intent] --> B[Classify]
-    B --> C[Choose depth]
-    C --> D[Shape work]
-    D --> E[Execute]
-    E --> F[Verify]
-    F --> G[Checkpoint]
-    G --> H[Decide]
-    H --> I[Learn]
-    I -. feedback .-> B
+2. **OAEM permanece externo** — não é necessário copiar código, skills, templates ou docs para o repositório consumidor.
+
+3. **Escolha o modo:**
+   - `method-only`: aplica apenas o método, sem dependências de runtime.
+   - `toolkit`: integra OAEM Toolkit Python para recursos completos.
+
+4. **OAEM pode ser adotado em qualquer stack:**
+   - Node.js, Python, Java, .NET, Go, outros.
+
+---
+
+## Estrutura Atual do Repositório
+
+```plaintext
+toolkit/                 # Toolkit Python canônico
+  ├── __init__.py
+  ├── adoption.py
+  ├── experience.py
+  ├── intent.py
+  └── loop_guard.py
+
+tests/                   # Testes canônicos e reprodutíveis
+  ├── test_adoption.py
+  ├── test_experience.py
+  ├── test_extended_loop_guard.py
+  ├── test_intent.py
+  ├── test_loop_guard.py
+  ├── test_method_only.py
+  └── test_project_isolation.py
+
+docs/
+skills/
+conformance/
+assets/
+CHANGELOG.md
+CONTRIBUTING.md
+LICENSE
+README.md, README.pt-BR.md
+ROADMAP.md
+SECURITY.md
+THIRD_PARTY_NOTICES.md
+.gitignore
+.editorconfig
+.graphifyignore
 ```
 
-## Adaptive Depth Overview
+---
 
-OAEM chooses the minimum sufficient engineering artifact and rigor based on risk, scope, and complexity.
+## OAEM Plug-and-Play
 
-## Pain → OAEM Response Summary
+- Adoção simples via manifesto.
+- Nenhuma dependência onerosa para o consumidor.
+- Bootstrap/Adoption sem side-effects destrutivos.
 
-OAEM addresses identified practical pains in AI-assisted software engineering such as documentation overhead, false completion claims, unclear human boundaries, cross-machine reproducibility, and others.
+---
 
-## Model/Harness Agnostic Architecture
+## Adaptive Intent Normalization (AIN)
 
-OAEM core remains independent of specific AI models or agent harnesses, implemented via adapters preserving method invariants.
+- Interpreta comandos naturais automaticamente (ex: “continue”, “corrija e valide”).
+- Aplica a estrutura mínima suficiente para cada intenção.
+- Nível 0: direto · Nível 1: normalização leve · Nível 2: contrato estruturado.
+- Nunca altera a intenção do usuário.
 
-## Repository Structure
+---
 
-- docs/  
-- methodology/  
-- skills/  
-- templates/  
-- adapters/  
-- conformance/  
-- examples/  
-- assets/
+## Experience Layer
 
-## Current Maturity
+- Persistência de decisões e validação entre sessões.
+- Lida com contradições, autoridade e isolamento de projetos.
 
-Experimental v0.1 foundation, shaped by practical use and evidence.
+---
 
-## Roadmap
+## Loop Guard
 
-- Foundation  
-- Alpha  
-- Beta  
-- Release Candidate  
-- 1.0 Stable
+- Idêntifica loops de falhas equivalentes.
+- Permite retry produtivo/limite, redirect advisory, stuck detection.
+- Não impõe barreira humana sem justificativa.
 
-Versioning reflects demonstrated maturity, not appearance.
+---
 
-## Inspirations and Acknowledgments
+## Proveniência
 
-OAEM was inspired in part by [GitHub Spec Kit](https://github.com/github/Spec-Kit) and [Skills for Real Engineers](https://github.com/mattpocock/skills).
+Inspirado em:
+- Ralph (apenas inspiração, sem código incorporado)
+- Microsoft TokenEconomizer (referência, sem dependência real)
+- Skills for Real Engineers
+- GitHub Spec Kit
 
-## Contributing
+---
 
-See [CONTRIBUTING.md](CONTRIBUTING.md).
+## Governança, Segurança, Roadmap
 
-## License
+Consulte:
+- [GOVERNANCE](docs/en/governance.md)
+- [SECURITY.md](SECURITY.md)
+- [CHANGELOG.md](CHANGELOG.md)
+- [ROADMAP.md](ROADMAP.md)
 
-MIT License — see [LICENSE](LICENSE).
+---
+
+## Contribuindo
+
+Veja [CONTRIBUTING.md](CONTRIBUTING.md).
+
+---
+
+## Licença
+
+MIT — veja [LICENSE](LICENSE).

@@ -11,7 +11,7 @@ Determine whether a vertical slice or change may legitimately be considered comp
 
 ## Core Rule
 
-Completion is not:
+Note: Completion is not:
 - agent confidence
 - summary wording
 - “looks done”
@@ -33,6 +33,8 @@ Completion avalia:
 - human boundaries
 - checkpoint state
 - scope coherence
+- documentation truth
+- artifact survival
 
 ## Foundation Completion States
 
@@ -53,7 +55,20 @@ Completion avalia:
 - intentionally postponed approved work yields DEFERRED
 - unfinished required outcome yields PARTIAL
 
-## Completion Contract
+## Documentation and Artifact Gates
+
+Completion evaluation must include the following gates when applicable:
+
+### Documentation Truth Gate
+
+- If the change altered public behavior, canonical documentation must remain correct.
+- If the change altered commands, usage flow, or architecture, related documentation must remain correct.
+- If a new document is created, it must not duplicate existing authority.
+- If documentation is obsolete, it must be updated, consolidated, or removed.
+
+### Artifact Survival Gate
+
+- Artifacts may remain only if necessary for execution, testing, maintenance, canonical documentation, or governance. Otherwise, they must be removed.
 
 A slice or change may reach COMPLETE only when all are true:
 
@@ -65,8 +80,54 @@ A slice or change may reach COMPLETE only when all are true:
 - required human decisions are satisfied
 - scope is coherent
 - checkpoint requirements are satisfied where applicable
+- documentation remains canonically correct where the change altered public behavior, adoption, commands, configuration, architecture, responsibilities, or human instructions
+- known obsolete files, scaffolding, placeholders, outputs, temporary artifacts, closed prototypes, closed pilots, external checkouts, or duplicate authorities have been removed or justified
 
 Otherwise completion must fail closed.
+
+## Documentation Truth Gate
+
+When applicable, verify all of the following:
+
+- If the change altered public behavior, canonical documentation still describes the real product.
+- If the change altered commands, configuration, adoption, or usage flow, the relevant README/getting-started instructions remain correct.
+- If the change altered architecture, responsibilities, canonical paths, or runtime expectations, the architectural authority remains correct.
+- If a new document was created, it does not duplicate an existing canonical authority without justification.
+- If a document became obsolete, it must be updated, consolidated, or removed.
+- A task must not be declared COMPLETE when human instructions are materially inconsistent with real behavior.
+
+Do not require documentation churn for strictly internal changes without documentable impact.
+
+## Artifact Survival Gate
+
+An artifact may remain only if it is necessary for at least one of these:
+
+- executing OAEM
+- testing OAEM
+- developing or maintaining OAEM
+- applying the OAEM Method
+- canonical contract or documentation
+- fresh clone or reproduction
+- security
+- license
+- governance
+- contribution
+
+Otherwise, remove it.
+
+This includes, when unjustified:
+
+- closed prototype
+- closed spike
+- closed pilot
+- regenerable output
+- external checkout
+- placeholder
+- intermediate report
+- duplicate authority
+- “maybe useful later” material
+
+Git preserves history. Do not keep artifacts only as memory of previous stages.
 
 ## Compliance
 
@@ -74,3 +135,4 @@ Otherwise completion must fail closed.
 - harness-agnostic
 - composable with classify-change, slice-vertically, and verify-evidence
 - preserves minimum sufficient rigor and fail-closed completion behavior
+- includes documentation truth and artifact survival as normal completion gates

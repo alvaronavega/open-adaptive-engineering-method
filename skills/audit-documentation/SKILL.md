@@ -20,6 +20,50 @@ Target state:
 - current information
 - easy discovery
 
+## Audit Process
+
+### A) Discovery and Proposal
+
+1. Scan the entire project;
+2. Inventory documentation;
+3. Detect architecture and conventions;
+4. Detect agent documentation;
+5. Detect duplication;
+6. Detect contradictions;
+7. Detect gaps;
+8. Detect excess;
+9. Detect obsolete files;
+10. Detect runtime outputs incorrectly documented/versioned;
+11. Propose minimal target structure;
+12. Present impact;
+13. Request human approval when necessary: 
+    - material deletion;
+    - broad movement;
+    - choosing between conflicting authorities;
+    - changing canonical language;
+    - potential information loss.
+
+### B) Approved Execution
+
+After approval:
+
+1. Create what is necessary;
+2. Update what is necessary;
+3. Separate mixed responsibilities;
+4. Consolidate duplications;
+5. Move documents;
+6. Rename;
+7. Delete obsolete;
+8. Update links;
+9. Update indexes;
+10. Validate commands and examples;
+11. Ensure bilingual parity/consistency;
+12. Remove temporary scripts;
+13. Remove temporary reports;
+14. Remove intermediate files;
+15. Execute Artifact Survival Gate;
+16. Produce final human report in pt-BR.
+
 ## Classification Contract
 
 Classify each relevant document as one or more of:
