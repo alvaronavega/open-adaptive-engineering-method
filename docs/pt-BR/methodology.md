@@ -58,6 +58,7 @@ flowchart LR
 ## Princípios de fundação
 
 1. **Adaptar profundidade ao risco real**
+2. **Incorporar princípios OAEM onde aplicável**
 2. **Vertical por padrão (horizontal apenas por necessidade demonstrada)**
 3. **Menor artefato suficiente**
 4. **Evidência acima de alegações**
@@ -124,6 +125,34 @@ Fluxo:
 Regra canônica:
 **Usar o menor artefato de engenharia suficiente para o risco real.**
 
+## Ciclo de vida dos artefatos
+
+Artefatos experimentais são temporários por padrão.
+
+Após uma decisão experimental:
+- conhecimento duradouro deve ser consolidado no artefato canônico apropriado;
+- testes duradouros devem ser movidos para a superfície canônica;
+- scaffolding descartável deve ser removido;
+- outputs de runtime regeneráveis devem ser ignorados;
+- evidência histórica deve ser preservada apenas quando necessária.
+
+Princípio canônico:
+**MINIMUM NECESSARY REPOSITORY**
+
+O repositório deve conter o mínimo necessário para:
+- compreender OAEM;
+- aplicar OAEM;
+- validar OAEM;
+- evoluir OAEM;
+- reproduzir o estado necessário.
+
+Ele não deve se tornar um arquivo permanente de toda exploração realizada.
+
+Novo artefato só deve ser criado quando:
+1. existir responsabilidade duradoura distinta;
+2. nenhum artefato canônico existente for adequado;
+3. o benefício da separação superar o custo de manutenção e descoberta.
+
 ## Conclusão e evidência
 
 “Concluído” é contrato, não declaração do agente.
@@ -163,8 +192,23 @@ Fronteiras humanas reais incluem:
 - release/publicação/deploy;
 - decisões de negócio/produto/jurídico/compliance.
 
-## Política de checkpoint
+## Política de Relatório Humano
 
+Adote o princípio: LEGÍVEL POR HUMANOS POR PADRÃO. LEGÍVEL POR MÁQUINAS QUANDO NECESSÁRIO.
+
+### Formato Padrão do Relatório
+1. **Resultado da Execução**: Status
+2. **O que aconteceu**: Descrição clara em Português do que ocorreu.
+3. **O que foi feito**: Mudanças ou ações materiais.
+4. **O que foi validado**: Comportamentos ou condições aceitas.
+5. **O que não foi validado**: Explícito se NÃO_EXECUTADO ou NÃO_COMPROVADO.
+6. **Problemas encontrados**: Falhas, inconsistências, ou riscos.
+7. **Bloqueios**: Blockers genuínos.
+8. **O que você precisa fazer**: Ação exata necessária.
+9. **Próximo passo recomendado**: Futuras ações ou ideias opcionais.
+
+### Estado Técnico Opcional
+Apresentado após o relatório humano para automação ou compatibilidade.
 Trabalho autônomo longo deve seguir:
 
 `fatia vertical → validação focada → checkpoint local → continuar`

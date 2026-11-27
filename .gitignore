@@ -21,4 +21,16 @@ yarn-error.log*
 *.log
 
 # Local graph/cache artifacts
+.graphify/cache/
+*cache*
+*.tmp
+*.log
+
+# TokenEconomizer temporary and generated artifacts
+TokenEconomizer/experiments/
+TokenEconomizer/tests/
+TokenEconomizer/plugin/
+TokenEconomizer/scripts/
+
+# graphify-axet
 .graphify/

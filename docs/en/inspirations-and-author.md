@@ -13,6 +13,23 @@ OAEM was inspired in part by:
 OAEM is not a fork or replacement for either project, and it is not endorsed by them.  
 It emerged from practical long-running experience applying specification-driven and skill-driven approaches across multi-agent, multi-harness engineering contexts where additional governance and evidence contracts were needed.
 
+## Provenance
+
+### Ralph
+
+- Relation: Inspiration
+- Areas: Iterative execution patterns
+- Embedded: No
+- Dependency: No
+
+### Microsoft TokenEconomizer
+
+- Relation: Reference/Inspiration
+- Areas studied: Experience optimization, loop detection/guard, tool pruning, cost telemetry
+- OAEM implementations are independent
+- Embedded: No
+- Dependency: No
+
 ## Author
 
 ### Alvaro Navega

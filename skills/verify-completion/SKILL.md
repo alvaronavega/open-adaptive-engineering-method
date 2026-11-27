@@ -18,7 +18,13 @@ Completion is not:
 - old validation evidence
 - partially implemented plans
 
-Completion evaluates:
+## Relatório Humano
+
+Ao relatar resultado ao humano, siga a política canônica definida em `docs/pt-BR/methodology.md`, na seção **Política de Relatório Humano**.
+
+Use português claro, preserve separação entre o que foi validado e o que não foi validado, e não esconda lacunas de evidência, blockers ou ações humanas necessárias.
+
+Completion avalia:
 - required outcome
 - acceptance criteria
 - required evidence
