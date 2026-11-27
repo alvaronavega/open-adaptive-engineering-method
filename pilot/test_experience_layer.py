@@ -1,7 +1,7 @@
 import unittest
 from pathlib import Path
 
-from ExperienceLayerPrototype import ExperienceManager
+from toolkit.experience import ExperienceManager
 
 
 class TestExperienceLayer(unittest.TestCase):
